@@ -14,6 +14,7 @@ Please contribute! This only supports the following types:
 - ✅ `Basis`
 - ✅ `Transform3D`
 - ✅ `Color`
+- ✅ `Plane`
 
 Be sure to place the following line somewhere before you start serializing/deserializing:
 

@@ -23,5 +23,6 @@ public static class GodotSerialization
     Serializer.AddConverter(new ColorConverter());
     Serializer.AddConverter(new Rect2Converter());
     Serializer.AddConverter(new Rect2IConverter());
+    Serializer.AddConverter(new PlaneConverter());
   }
 }
