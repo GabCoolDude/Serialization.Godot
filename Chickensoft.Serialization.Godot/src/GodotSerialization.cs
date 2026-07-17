@@ -25,5 +25,6 @@ public static class GodotSerialization
     Serializer.AddConverter(new Vector4Converter());
     Serializer.AddConverter(new Vector4IConverter());
     Serializer.AddConverter(new ColorConverter());
+    Serializer.AddConverter(new ProjectionConverter());
   }
 }

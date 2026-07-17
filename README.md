@@ -18,6 +18,7 @@ Please contribute! This only supports the following types:
 - ✅ `Vector4`
 - ✅ `Vector4I`
 - ✅ `Color`
+- ✅ `Projection`
 
 Be sure to place the following line somewhere before you start serializing/deserializing:
 
